@@ -61,7 +61,3 @@ Os números vão de dezembro de 2021 a novembro de 2026.
 1. A Selic teve dois ciclos de alta no período. Subiu de 9,25% para 13,75% em 2022, caiu até 10,50% em 2024 e voltou a subir até 15%, onde ficou de junho de 2025 a fevereiro de 2026. Em novembro de 2026 estava em 13,75%.
 2. O juro real mudou bem mais que a inflação. Ele foi de 5,72% em outubro de 2024 para 10,78% em fevereiro de 2026, enquanto o IPCA em 12 meses ficou entre 3,8% e 5,5%. A maior parte da alta veio da Selic.
 3. O maior dólar médio foi o de dezembro de 2024, R$ 6,10. Ele caiu até R$ 4,98 em maio de 2026, mas subiu de R$ 5,13 para R$ 5,66 entre outubro e novembro de 2026, a maior alta de um mês para o outro no período.
-
-## O que aprendi
-
-(escrever)
